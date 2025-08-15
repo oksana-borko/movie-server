@@ -1,0 +1,119 @@
+{
+	"info": {
+		"_postman_id": "e2c6ca0a-3c47-4a7a-9b7b-3b2f0d9f0abc",
+		"name": "mflix-homework-server",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "IMDb < Tomatoes",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{baseUrl}}/api/movies/imdb-lt-tomatoes",
+					"host": [
+						"{{baseUrl}}"
+					],
+					"path": [
+						"api",
+						"movies",
+						"imdb-lt-tomatoes"
+					]
+				}
+			}
+		},
+		{
+			"name": "Russian only",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{baseUrl}}/api/movies/lang/russian-only",
+					"host": [
+						"{{baseUrl}}"
+					],
+					"path": [
+						"api",
+						"movies",
+						"lang",
+						"russian-only"
+					]
+				}
+			}
+		},
+		{
+			"name": "Genres: Action AND Comedy",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{baseUrl}}/api/movies/genres/action-comedy",
+					"host": [
+						"{{baseUrl}}"
+					],
+					"path": [
+						"api",
+						"movies",
+						"genres",
+						"action-comedy"
+					]
+				}
+			}
+		},
+		{
+			"name": "Top awards wins (titles only)",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{baseUrl}}/api/movies/awards/top-wins?limit={{limit}}",
+					"host": [
+						"{{baseUrl}}"
+					],
+					"path": [
+						"api",
+						"movies",
+						"awards",
+						"top-wins"
+					],
+					"query": [
+						{
+							"key": "limit",
+							"value": "{{limit}}"
+						}
+					]
+				}
+			}
+		},
+		{
+			"name": "2010 grouped by imdb.rating",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{baseUrl}}/api/movies/2010/ratings-group",
+					"host": [
+						"{{baseUrl}}"
+					],
+					"path": [
+						"api",
+						"movies",
+						"2010",
+						"ratings-group"
+					]
+				}
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "baseUrl",
+			"value": "http://localhost:3500"
+		},
+		{
+			"key": "limit",
+			"value": "2"
+		}
+	]
+}
